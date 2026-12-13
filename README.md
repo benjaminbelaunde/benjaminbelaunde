@@ -2,9 +2,7 @@
 
 I build tools for people who plan, move and deliver goods. I’m a mechanical and industrial engineer and an MBA candidate at Berkeley Haas.
 
-At Tenaris, I worked on allocating production across plants months ahead of delivery. At Mercado Libre, I worked on the minutes between labeling a package and dispatching it. At Amazon, I built a simulator to help managers anticipate training gaps by shift.
-
-Today I’m building [Merkureo](https://merkureo.com) with Carlos Mena. We’re exploring how much of an everyday purchase a customer can delegate to an AI agent while keeping control of the cost and delivery time.
+Today I’m building [Merkureo](https://merkureo.com). We’re exploring how much of an everyday purchase a customer can delegate to an AI agent while keeping control of the cost and delivery time.
 
 ## Three decisions you can try
 
