@@ -4,7 +4,7 @@ I build tools for people who plan, move and deliver goods. I’m a mechanical an
 
 Today I’m building [Merkureo](https://merkureo.com). We’re exploring how much of an everyday purchase a customer can delegate to an AI agent while keeping control of the cost and delivery time.
 
-## Four decisions you can try
+## Four things I'm working on
 
 | Project | The decision | Under the hood |
 | --- | --- | --- |
